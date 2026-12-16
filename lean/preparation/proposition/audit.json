@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension zero is irrelevant, since only large dimensions count.",
+      "clause": "subcube-1",
+      "conclusion": "The three logarithms obey the printed chain and the extra bound.",
+      "definitions": "A part is a coordinate subcube given by its free coordinates.",
+      "dependencies": "Uses real powers and the natural logarithm of Mathlib.",
+      "hypotheses": "The dimension is large, and no other condition is imposed.",
+      "nonvacuity": "Parallel edges show that all three counts are positive.",
+      "quantifiers": "One positive constant comes before all large dimensions.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6128a51febcd36ae7d41b76480df66de41d513d92e5f50f398b57a8da46ff6cf",
+  "repository": "lean4human/L4H-20261216-083419-7DB7-GKWCubePartitionBounds",
+  "reviewer_operation": "site-review-kovUeFFnuGmMxU8crWUL9OCWGHKBWjQtNRzF1vLe19o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The theorem gives a lower bound for the count with edges and squares, the two inclusions, an upper bound for the full count and a better upper bound for the count with singletons. The target has all five inequalities with one constant for all large dimensions.",
+  "source_digest": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2",
+  "target_id": "proposition"
+}
