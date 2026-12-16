@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "8364461c3eadcb3a7510fbb4cf86769c4598a7710e9bd3b62ae7fe43d16e2f44",
-      "source": {
-        "revision": "0803d99ce5f3b1ac9a1f4a36fe450cbe2e0a1d92",
-        "path": "README.md",
-        "sha256": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 3, Theorem 1.2",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "For some absolute $C>0$ and all sufficiently large $d$, $a-Cnd^{-1/3}(\\log d)^{4/3}\\le\\log R\\le\\log Z\\le\\log f\\le a+Cnd^{-1/4}$ and $\\log Z\\le a+Cnd^{-1/3}$.",
@@ -37,7 +23,45 @@
           "title": "子立方体划分计数的定量界",
           "value": "这些界确定三种计数共有的第二项。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Only sufficiently large dimensions are constrained.",
+        "correspondence": {
+          "conclusion": "For some absolute $C>0$ and all sufficiently large $d$, $a-Cnd^{-1/3}(\\log d)^{4/3}\\le\\log R\\le\\log Z\\le\\log f\\le a+Cnd^{-1/4}$ and $\\log Z\\le a+Cnd^{-1/3}$.",
+          "correspondence": "The three logs are bounded simultaneously with the improved upper error for the restricted family.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $R=f_{\\{1,2\\}}(d)$, $Z=f_{\\{0,1,2\\}}(d)$, $f=f(d)$.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $R=f_{\\{1,2\\}}(d)$, $Z=f_{\\{0,1,2\\}}(d)$, $f=f(d)$.",
+          "reviewer": "site-review-kovUeFFnuGmMxU8crWUL9OCWGHKBWjQtNRzF1vLe19o",
+          "scope": "p. 3, Theorem 1.2",
+          "source_statement": "Theorem 1.2 . There exists an absolute constant C>0 such that, for all sufficiently large d , \\begin{split}n(\\log d-1+\\gamma)-C\\,n\\,d^{-1/3}(\\log d)^{4/3}&\\leq\\log R_{d}\\leq\\log Z_{d}\\leq\\log f(d)\\\\ &\\leq n(\\log d-1+\\gamma)+C\\,n\\,d^{-1/4}.\\end{split} (1.4) Moreover, \\log Z_{d}\\leq n(\\log d-1+\\gamma)+C\\,n\\,d^{-1/3} ."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $R=f_{\\{1,2\\}}(d)$, $Z=f_{\\{0,1,2\\}}(d)$, $f=f(d)$.",
+        "evidence": {
+          "audit_sha256": "663611953877af7b73530db780d15b0ce28fa049e89b69a405c917115d6094fc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6128a51febcd36ae7d41b76480df66de41d513d92e5f50f398b57a8da46ff6cf"
+        },
+        "nonvacuity": "Parallel edges in a fixed direction tile every positive dimension.",
+        "preparer": "site-publication-0803d99ce5f3b1ac9a1f4a36fe450cbe2e0a1d92",
+        "reviewer": "site-review-kovUeFFnuGmMxU8crWUL9OCWGHKBWjQtNRzF1vLe19o",
+        "source_sha256": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2",
+        "target_digest": "8364461c3eadcb3a7510fbb4cf86769c4598a7710e9bd3b62ae7fe43d16e2f44"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 3, Theorem 1.2",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "0803d99ce5f3b1ac9a1f4a36fe450cbe2e0a1d92",
+        "sha256": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2"
+      },
+      "state": "ready",
+      "target_digest": "8364461c3eadcb3a7510fbb4cf86769c4598a7710e9bd3b62ae7fe43d16e2f44"
     }
   }
 }
