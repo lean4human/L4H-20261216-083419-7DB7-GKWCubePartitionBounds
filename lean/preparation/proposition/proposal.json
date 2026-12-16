@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Theorem 1.2 . There exists an absolute constant C>0 such that, for all sufficiently large d , \\begin{split}n(\\log d-1+\\gamma)-C\\,n\\,d^{-1/3}(\\log d)^{4/3}&\\leq\\log R_{d}\\leq\\log Z_{d}\\leq\\log f(d)\\\\ &\\leq n(\\log d-1+\\gamma)+C\\,n\\,d^{-1/4}.\\end{split} (1.4) Moreover, \\log Z_{d}\\leq n(\\log d-1+\\gamma)+C\\,n\\,d^{-1/3} .",
+      "id": "subcube-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop,\n    let a := gkwN d * (Real.log d - 1 + gkwGamma)\n    let b := C * gkwN d * (d : ℝ)^(-(1/3:ℝ))\n    let R := Real.log (gkwF 2 d {1,2})\n    let Z := Real.log (gkwF 2 d {0,1,2})\n    let F := Real.log (gkwF 2 d Set.univ)\n    a - b * (Real.log d)^(4/3:ℝ) ≤ R ∧ R ≤ Z ∧ Z ≤ F ∧\n      F ≤ a + C * gkwN d * (d : ℝ)^(-(1/4:ℝ)) ∧ Z ≤ a + b",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-0803d99ce5f3b1ac9a1f4a36fe450cbe2e0a1d92",
+  "reading": {
+    "en": {
+      "contribution": "Quantitative bounds for counts of subcube partitions.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "These bounds determine the common second term in three counts.",
+      "statement": "For some absolute $C>0$ and all sufficiently large $d$, $a-Cnd^{-1/3}(\\log d)^{4/3}\\le\\log R\\le\\log Z\\le\\log f\\le a+Cnd^{-1/4}$ and $\\log Z\\le a+Cnd^{-1/3}$.",
+      "title": "Quantitative bounds for counts of subcube partitions"
+    },
+    "zh": {
+      "contribution": "子立方体划分计数的定量界。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "这些界确定三种计数共有的第二项。",
+      "statement": "存在绝对常数 $C>0$，使充分大的 $d$ 满足 $a-Cnd^{-1/3}(\\log d)^{4/3}\\le\\log R\\le\\log Z\\le\\log f\\le a+Cnd^{-1/4}$ 且 $\\log Z\\le a+Cnd^{-1/3}$。",
+      "title": "子立方体划分计数的定量界"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DB7-GKWCubePartitionBounds",
+  "review_scope": {
+    "boundary_cases": "Only sufficiently large dimensions are constrained.",
+    "correspondence": {
+      "conclusion": "For some absolute $C>0$ and all sufficiently large $d$, $a-Cnd^{-1/3}(\\log d)^{4/3}\\le\\log R\\le\\log Z\\le\\log f\\le a+Cnd^{-1/4}$ and $\\log Z\\le a+Cnd^{-1/3}$.",
+      "correspondence": "The three logs are bounded simultaneously with the improved upper error for the restricted family.",
+      "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $R=f_{\\{1,2\\}}(d)$, $Z=f_{\\{0,1,2\\}}(d)$, $f=f(d)$.",
+      "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $R=f_{\\{1,2\\}}(d)$, $Z=f_{\\{0,1,2\\}}(d)$, $f=f(d)$.",
+      "reviewer": "site-review-kovUeFFnuGmMxU8crWUL9OCWGHKBWjQtNRzF1vLe19o",
+      "scope": "p. 3, Theorem 1.2",
+      "source_statement": "Theorem 1.2 . There exists an absolute constant C>0 such that, for all sufficiently large d , \\begin{split}n(\\log d-1+\\gamma)-C\\,n\\,d^{-1/3}(\\log d)^{4/3}&\\leq\\log R_{d}\\leq\\log Z_{d}\\leq\\log f(d)\\\\ &\\leq n(\\log d-1+\\gamma)+C\\,n\\,d^{-1/4}.\\end{split} (1.4) Moreover, \\log Z_{d}\\leq n(\\log d-1+\\gamma)+C\\,n\\,d^{-1/3} ."
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. $R=f_{\\{1,2\\}}(d)$, $Z=f_{\\{0,1,2\\}}(d)$, $f=f(d)$.",
+    "nonvacuity": "Parallel edges in a fixed direction tile every positive dimension.",
+    "preparer": "site-publication-0803d99ce5f3b1ac9a1f4a36fe450cbe2e0a1d92",
+    "reviewer": "site-review-kovUeFFnuGmMxU8crWUL9OCWGHKBWjQtNRzF1vLe19o",
+    "source_sha256": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2",
+    "target_digest": "8364461c3eadcb3a7510fbb4cf86769c4598a7710e9bd3b62ae7fe43d16e2f44"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 3, Theorem 1.2",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "0803d99ce5f3b1ac9a1f4a36fe450cbe2e0a1d92",
+    "sha256": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2"
+  },
+  "source_digest": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2",
+  "sources": {
+    "README.md": {
+      "sha256": "51477a27451ef39054c46d3a99502fdcf1a2397535e9a18643d41e16870ab7f2"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\nnoncomputable def gkwP : ℝ := Real.sqrt 3 - 1\nnoncomputable def gkwAlpha : ℝ := (1 - gkwP) / 2\nnoncomputable def gkwGamma : ℝ := -Real.log gkwP - gkwAlpha\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop,\n    let a := gkwN d * (Real.log d - 1 + gkwGamma)\n    let b := C * gkwN d * (d : ℝ)^(-(1/3:ℝ))\n    let R := Real.log (gkwF 2 d {1,2})\n    let Z := Real.log (gkwF 2 d {0,1,2})\n    let F := Real.log (gkwF 2 d Set.univ)\n    a - b * (Real.log d)^(4/3:ℝ) ≤ R ∧ R ≤ Z ∧ Z ≤ F ∧\n      F ≤ a + C * gkwN d * (d : ℝ)^(-(1/4:ℝ)) ∧ Z ≤ a + b\n",
+    "state": "preparing",
+    "target_digest": "8364461c3eadcb3a7510fbb4cf86769c4598a7710e9bd3b62ae7fe43d16e2f44"
+  },
+  "target_id": "proposition"
+}
